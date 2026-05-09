@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>LIN2VA - Asesmen HOTS SPLDV</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<div class="app-credit">
+  by Idayya671
+</div>
+
+<body>
+
+<!-- BACKGROUND ANIMASI -->
+<div class="bg-animation">
+
+<span>x + y = 10</span>
+<span>2x - y = 5</span>
+<span>x = ?</span>
+<span>3x + 2y</span>
+<span>SPLDV</span>
+<span>x + y</span>
+
+</div>
+
+<header>
+
+<h1>📘 LIN2VA</h1>
+
+<p>
+Asesmen HOTS SPLDV SMP
+</p>
+
+</header>
+
+<div class="container">
+
+<!-- ================= HALAMAN AWAL ================= -->
+<div id="start-screen"
+class="card fade-in">
+
+<div class="math-icon">
+📊
+</div>
+
+<h2>
+Selamat Datang 👋
+</h2>
+
+<p>
+Uji kemampuan berpikir kritis dan
+pemecahan masalahmu dalam materi
+Sistem Persamaan Linear Dua Variabel.
+</p>
+
+<input
+type="text"
+id="nama"
+placeholder="Masukkan Nama Siswa"
+>
+
+<input
+type="text"
+id="kelas"
+placeholder="Masukkan Kelas"
+>
+
+<button onclick="mulaiQuiz()">
+🚀 Mulai Asesmen
+</button>
+
+<!-- TOMBOL DASHBOARD -->
+<button onclick="showDashboard()">
+📊 Dashboard Nilai
+</button>
+
+</div>
+
+<!-- ================= HALAMAN SOAL ================= -->
+<div id="quiz-screen"
+class="card hidden fade-in">
+
+<!-- TIMER -->
+<div id="timer-box">
+⏳ Waktu:
+<span id="timer">60</span> detik
+</div>
+
+<!-- TOP BAR -->
+<div class="top-bar">
+
+<span id="nomor"></span>
+
+<span id="score">
+Skor: 0
+</span>
+
+</div>
+
+<!-- PROGRESS -->
+<div class="progress-box">
+
+<div id="progress"></div>
+
+</div>
+
+<!-- SOAL -->
+<h3 id="question"></h3>
+
+<!-- OPTIONS -->
+<div id="options"></div>
+
+<!-- FEEDBACK -->
+<div id="feedback"
+class="feedback hidden">
+</div>
+
+<!-- ================= ESAI ================= -->
+<div id="essay-box"
+class="hidden">
+
+<textarea
+id="essay-answer"
+placeholder="Tuliskan jawabanmu di sini...">
+</textarea>
+
+<button onclick="submitEssay()">
+📝 Kirim Jawaban
+</button>
+
+</div>
+
+<!-- NEXT -->
+<button id="nextBtn"
+class="hidden"
+onclick="nextQuestion()">
+
+Soal Berikutnya
+
+</button>
+
+</div>
+
+<!-- ================= HASIL ================= -->
+<div id="result-screen"
+class="card hidden fade-in">
+
+<div class="result-icon">
+🎉
+</div>
+
+<h2>
+Asesmen Selesai
+</h2>
+
+<h3 id="finalName"></h3>
+<p id="finalClass"></p>
+<p id="finalScore"></p>
+
+<p id="motivasi"></p>
+
+<!-- RINCIAN NILAI -->
+<div id="detail-penilaian"></div>
+
+
+</div>
+
+<!-- ================= DASHBOARD ================= -->
+<div id="dashboard-screen"
+class="card hidden fade-in">
+
+<h2>
+📊 Dashboard Hasil Siswa
+</h2>
+
+<p>
+Riwayat hasil pengerjaan asesmen HOTS SPLDV
+</p>
+
+<div id="dashboard-data"></div>
+
+<br>
+
+<button onclick="kembaliHome()">
+🏠 Kembali ke Home
+</button>
+
+<button onclick="hapusDashboard()">
+🗑 Hapus Data
+</button>
+
+<button onclick="exportExcel()">
+📥 Export Excel
+</button>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
